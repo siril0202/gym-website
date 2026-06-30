@@ -1,0 +1,6 @@
+{
+  "name": "Titan Elite Fitness",
+  "description": "Premium luxury gym and fitness center in Madurai, Tamil Nadu, offering state-of-the-art equipment, elite personal trainers, and bespoke nutrition coaching.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
